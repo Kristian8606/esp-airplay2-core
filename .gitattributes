@@ -1,0 +1,4 @@
+# Every text file is checked out with LF, also on Windows with
+# core.autocrlf=true, so the ESP-IDF component manager gets the same files
+# everywhere (and the same hashes as in a firmware's dependencies.lock).
+* text=auto eol=lf
