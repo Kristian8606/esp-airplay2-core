@@ -33,11 +33,11 @@ dependencies:
   ap2_core:
     git: https://github.com/Kristian8606/esp-airplay2-core.git
     path: components/ap2_core
-    version: v1.2.1
+    version: v1.2.2
   apple_clock:
     git: https://github.com/Kristian8606/esp-airplay2-core.git
     path: components/apple_clock
-    version: v1.2.1
+    version: v1.2.2
 ```
 
 A change here reaches a firmware only when that firmware moves to the new

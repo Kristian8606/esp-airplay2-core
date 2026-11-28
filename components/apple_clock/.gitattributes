@@ -1,0 +1,4 @@
+# LF on checkout, also on Windows with core.autocrlf=true. The ESP-IDF
+# component manager fetches only this folder, so the .gitattributes at the
+# repository root does not reach it.
+* text=auto eol=lf
