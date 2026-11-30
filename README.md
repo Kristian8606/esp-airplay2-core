@@ -1,5 +1,13 @@
 # esp-airplay2-core
 
+> [!IMPORTANT]
+> **No longer used (2026-11-30).** The code now lives in the two projects
+> that used it, each with its own copy in `components/`:
+> [esp32-airplay2-surround](https://github.com/Kristian8606/esp32-airplay2-surround)
+> and [airplay-esp32](https://github.com/Kristian8606/airplay-esp32). Both
+> started from `v1.2.2`. Fixes go to those projects (see their
+> `docs/PORTING.md`), not here. This repository is kept for its history.
+
 The part of an ESP32 AirPlay 2 receiver that talks to Apple, as two ESP-IDF
 components:
 
